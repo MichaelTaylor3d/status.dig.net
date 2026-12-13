@@ -1,0 +1,912 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>https://status.dig.net/</id>
+  <title>DIG Network Status</title>
+  <subtitle>Status-change history for the core DIG Network systems.</subtitle>
+  <updated>2026-08-20T14:08:01.364Z</updated>
+  <link rel="self" type="application/atom+xml" href="https://status.dig.net/feed.xml" />
+  <link rel="alternate" type="text/html" href="https://status.dig.net/" />
+  <entry>
+    <id>https://status.dig.net/#cdn-2026-06-28T22:10:00.589Z</id>
+    <title>cdn.dig.net: degraded</title>
+    <updated>2026-06-28T22:10:00.589Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">cdn.dig.net is now degraded (was down).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-06-30T17:12:31.758Z</id>
+    <title>hub.dig.net /v1: degraded</title>
+    <updated>2026-06-30T17:12:31.758Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-06-30T17:12:31.844Z</id>
+    <title>docs.dig.net: degraded</title>
+    <updated>2026-06-30T17:12:31.844Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-06-30T17:12:32.048Z</id>
+    <title>rpc.dig.net: down</title>
+    <updated>2026-06-30T17:12:32.048Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net is now down (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-06-30T17:56:19.121Z</id>
+    <title>docs.dig.net: up</title>
+    <updated>2026-06-30T17:56:19.121Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-06-30T17:56:19.366Z</id>
+    <title>hub.dig.net /v1: up</title>
+    <updated>2026-06-30T17:56:19.366Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-06-30T17:56:19.967Z</id>
+    <title>rpc.dig.net: up</title>
+    <updated>2026-06-30T17:56:19.967Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net recovered (down -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#relay-2026-06-30T23:50:27.534Z</id>
+    <title>relay.dig.net: degraded</title>
+    <updated>2026-06-30T23:50:27.534Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">relay.dig.net is now degraded (was down).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#relay-2026-07-01T01:20:52.369Z</id>
+    <title>relay.dig.net: up</title>
+    <updated>2026-07-01T01:20:52.369Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">relay.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#coinset-2026-07-01T11:46:32.003Z</id>
+    <title>coinset.org ChainView: down</title>
+    <updated>2026-07-01T11:46:32.003Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">coinset.org ChainView is now down (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#chia-mainnet-2026-07-01T11:46:41.822Z</id>
+    <title>Chia mainnet: down</title>
+    <updated>2026-07-01T11:46:41.822Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">Chia mainnet is now down (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#coinset-2026-07-01T12:44:16.804Z</id>
+    <title>coinset.org ChainView: up</title>
+    <updated>2026-07-01T12:44:16.804Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">coinset.org ChainView recovered (down -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#chia-mainnet-2026-07-01T12:44:26.688Z</id>
+    <title>Chia mainnet: up</title>
+    <updated>2026-07-01T12:44:26.688Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">Chia mainnet recovered (down -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#coinset-2026-07-02T13:03:50.088Z</id>
+    <title>coinset.org ChainView: down</title>
+    <updated>2026-07-02T13:03:50.088Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">coinset.org ChainView is now down (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#chia-mainnet-2026-07-02T13:04:00.127Z</id>
+    <title>Chia mainnet: down</title>
+    <updated>2026-07-02T13:04:00.127Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">Chia mainnet is now down (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#coinset-2026-07-02T15:26:18.636Z</id>
+    <title>coinset.org ChainView: up</title>
+    <updated>2026-07-02T15:26:18.636Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">coinset.org ChainView recovered (down -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#chia-mainnet-2026-07-02T15:26:28.744Z</id>
+    <title>Chia mainnet: up</title>
+    <updated>2026-07-02T15:26:28.744Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">Chia mainnet recovered (down -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#coinset-2026-07-22T01:08:52.298Z</id>
+    <title>coinset.org ChainView: down</title>
+    <updated>2026-07-22T01:08:52.298Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">coinset.org ChainView is now down (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#chia-mainnet-2026-07-22T01:09:01.806Z</id>
+    <title>Chia mainnet: down</title>
+    <updated>2026-07-22T01:09:01.806Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">Chia mainnet is now down (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#coinset-2026-07-22T04:34:56.789Z</id>
+    <title>coinset.org ChainView: up</title>
+    <updated>2026-07-22T04:34:56.789Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">coinset.org ChainView recovered (down -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#chia-mainnet-2026-07-22T04:35:06.526Z</id>
+    <title>Chia mainnet: up</title>
+    <updated>2026-07-22T04:35:06.526Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">Chia mainnet recovered (down -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-07-23T16:09:05.322Z</id>
+    <title>docs.dig.net: degraded</title>
+    <updated>2026-07-23T16:09:05.322Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-07-23T17:47:25.293Z</id>
+    <title>docs.dig.net: up</title>
+    <updated>2026-07-23T17:47:25.293Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#apt-2026-07-23T21:31:53.259Z</id>
+    <title>apt.dig.net: degraded</title>
+    <updated>2026-07-23T21:31:53.259Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">apt.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#apt-2026-07-23T22:35:03.228Z</id>
+    <title>apt.dig.net: up</title>
+    <updated>2026-07-23T22:35:03.228Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">apt.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-07-26T04:47:23.029Z</id>
+    <title>hub.dig.net /v1: degraded</title>
+    <updated>2026-07-26T04:47:23.029Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-07-26T04:47:23.268Z</id>
+    <title>docs.dig.net: degraded</title>
+    <updated>2026-07-26T04:47:23.268Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-07-26T04:47:23.438Z</id>
+    <title>rpc.dig.net: down</title>
+    <updated>2026-07-26T04:47:23.438Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net is now down (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-07-26T07:27:54.007Z</id>
+    <title>docs.dig.net: up</title>
+    <updated>2026-07-26T07:27:54.007Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-07-26T07:27:54.837Z</id>
+    <title>rpc.dig.net: up</title>
+    <updated>2026-07-26T07:27:54.837Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net recovered (down -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-07-26T07:27:54.968Z</id>
+    <title>hub.dig.net /v1: up</title>
+    <updated>2026-07-26T07:27:54.968Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-07-26T15:18:35.684Z</id>
+    <title>hub.dig.net /v1: degraded</title>
+    <updated>2026-07-26T15:18:35.684Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-07-26T15:18:35.857Z</id>
+    <title>rpc.dig.net: down</title>
+    <updated>2026-07-26T15:18:35.857Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net is now down (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-07-26T15:18:35.966Z</id>
+    <title>docs.dig.net: degraded</title>
+    <updated>2026-07-26T15:18:35.966Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-07-26T16:27:46.360Z</id>
+    <title>docs.dig.net: up</title>
+    <updated>2026-07-26T16:27:46.360Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-07-26T16:27:47.351Z</id>
+    <title>rpc.dig.net: up</title>
+    <updated>2026-07-26T16:27:47.351Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net recovered (down -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-07-26T16:27:47.526Z</id>
+    <title>hub.dig.net /v1: up</title>
+    <updated>2026-07-26T16:27:47.526Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#relay-2026-07-27T18:13:44.815Z</id>
+    <title>relay.dig.net: degraded</title>
+    <updated>2026-07-27T18:13:44.815Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">relay.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#apt-2026-07-27T18:13:44.861Z</id>
+    <title>apt.dig.net: degraded</title>
+    <updated>2026-07-27T18:13:44.861Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">apt.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#coinset-2026-07-27T18:13:45.066Z</id>
+    <title>coinset.org ChainView: degraded</title>
+    <updated>2026-07-27T18:13:45.066Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">coinset.org ChainView is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-07-27T18:13:45.275Z</id>
+    <title>hub.dig.net /v1: degraded</title>
+    <updated>2026-07-27T18:13:45.275Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-07-27T18:13:45.568Z</id>
+    <title>rpc.dig.net: degraded</title>
+    <updated>2026-07-27T18:13:45.568Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#bugreport-api-2026-07-27T18:13:45.586Z</id>
+    <title>api.bugreport.dig.net: degraded</title>
+    <updated>2026-07-27T18:13:45.586Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">api.bugreport.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#on-resolver-2026-07-27T18:13:46.302Z</id>
+    <title>*.on.dig.net: degraded</title>
+    <updated>2026-07-27T18:13:46.302Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">*.on.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#relay-2026-07-27T19:59:28.593Z</id>
+    <title>relay.dig.net: up</title>
+    <updated>2026-07-27T19:59:28.593Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">relay.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#coinset-2026-07-27T19:59:28.615Z</id>
+    <title>coinset.org ChainView: up</title>
+    <updated>2026-07-27T19:59:28.615Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">coinset.org ChainView recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#apt-2026-07-27T19:59:28.760Z</id>
+    <title>apt.dig.net: up</title>
+    <updated>2026-07-27T19:59:28.760Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">apt.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#on-resolver-2026-07-27T19:59:28.981Z</id>
+    <title>*.on.dig.net: up</title>
+    <updated>2026-07-27T19:59:28.981Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">*.on.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-07-27T19:59:29.256Z</id>
+    <title>rpc.dig.net: up</title>
+    <updated>2026-07-27T19:59:29.256Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#bugreport-api-2026-07-27T19:59:29.436Z</id>
+    <title>api.bugreport.dig.net: up</title>
+    <updated>2026-07-27T19:59:29.436Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">api.bugreport.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-07-27T19:59:29.482Z</id>
+    <title>hub.dig.net /v1: up</title>
+    <updated>2026-07-27T19:59:29.482Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-07-28T04:28:46.091Z</id>
+    <title>hub.dig.net /v1: degraded</title>
+    <updated>2026-07-28T04:28:46.091Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-07-28T04:28:46.309Z</id>
+    <title>docs.dig.net: degraded</title>
+    <updated>2026-07-28T04:28:46.309Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-07-28T04:28:46.467Z</id>
+    <title>rpc.dig.net: down</title>
+    <updated>2026-07-28T04:28:46.467Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net is now down (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-07-28T07:20:14.309Z</id>
+    <title>docs.dig.net: up</title>
+    <updated>2026-07-28T07:20:14.309Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-07-28T07:20:15.219Z</id>
+    <title>rpc.dig.net: up</title>
+    <updated>2026-07-28T07:20:15.219Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net recovered (down -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-07-28T07:20:15.327Z</id>
+    <title>hub.dig.net /v1: up</title>
+    <updated>2026-07-28T07:20:15.327Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#on-resolver-2026-08-02T17:36:05.430Z</id>
+    <title>*.on.dig.net: down</title>
+    <updated>2026-08-02T17:36:05.430Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">*.on.dig.net is now down (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#on-resolver-2026-08-02T18:40:15.555Z</id>
+    <title>*.on.dig.net: up</title>
+    <updated>2026-08-02T18:40:15.555Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">*.on.dig.net recovered (down -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-08-02T19:58:16.414Z</id>
+    <title>rpc.dig.net: down</title>
+    <updated>2026-08-02T19:58:16.414Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net is now down (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-08-02T21:05:51.466Z</id>
+    <title>rpc.dig.net: degraded</title>
+    <updated>2026-08-02T21:05:51.466Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net is now degraded (was down).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-08-02T22:09:28.449Z</id>
+    <title>rpc.dig.net: down</title>
+    <updated>2026-08-02T22:09:28.449Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net is now down (was degraded).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-08-03T04:02:45.339Z</id>
+    <title>rpc.dig.net: up</title>
+    <updated>2026-08-03T04:02:45.339Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net recovered (down -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-08-04T04:32:35.611Z</id>
+    <title>hub.dig.net /v1: degraded</title>
+    <updated>2026-08-04T04:32:35.611Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#dignet-2026-08-04T04:32:35.692Z</id>
+    <title>dig.net: degraded</title>
+    <updated>2026-08-04T04:32:35.692Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-08-04T04:32:35.796Z</id>
+    <title>docs.dig.net: degraded</title>
+    <updated>2026-08-04T04:32:35.796Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-08-04T04:32:35.983Z</id>
+    <title>rpc.dig.net: down</title>
+    <updated>2026-08-04T04:32:35.983Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net is now down (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-08-04T07:20:21.130Z</id>
+    <title>docs.dig.net: up</title>
+    <updated>2026-08-04T07:20:21.130Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#dignet-2026-08-04T07:20:21.195Z</id>
+    <title>dig.net: up</title>
+    <updated>2026-08-04T07:20:21.195Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-08-04T07:20:21.562Z</id>
+    <title>rpc.dig.net: up</title>
+    <updated>2026-08-04T07:20:21.562Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net recovered (down -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-08-04T07:20:22.455Z</id>
+    <title>hub.dig.net /v1: up</title>
+    <updated>2026-08-04T07:20:22.455Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-08-08T15:12:23.178Z</id>
+    <title>hub.dig.net /v1: degraded</title>
+    <updated>2026-08-08T15:12:23.178Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#dignet-2026-08-08T15:12:23.239Z</id>
+    <title>dig.net: degraded</title>
+    <updated>2026-08-08T15:12:23.239Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-08-08T15:12:23.316Z</id>
+    <title>rpc.dig.net: down</title>
+    <updated>2026-08-08T15:12:23.316Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net is now down (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-08-08T15:12:23.346Z</id>
+    <title>docs.dig.net: degraded</title>
+    <updated>2026-08-08T15:12:23.346Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-08-08T15:49:37.335Z</id>
+    <title>docs.dig.net: up</title>
+    <updated>2026-08-08T15:49:37.335Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#dignet-2026-08-08T15:49:37.426Z</id>
+    <title>dig.net: up</title>
+    <updated>2026-08-08T15:49:37.426Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-08-08T15:49:37.754Z</id>
+    <title>rpc.dig.net: up</title>
+    <updated>2026-08-08T15:49:37.754Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net recovered (down -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-08-08T15:49:38.093Z</id>
+    <title>hub.dig.net /v1: up</title>
+    <updated>2026-08-08T15:49:38.093Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#explore-2026-08-10T22:55:23.619Z</id>
+    <title>explore.dig.net: degraded</title>
+    <updated>2026-08-10T22:55:23.619Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">explore.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#explore-2026-08-10T23:41:39.316Z</id>
+    <title>explore.dig.net: up</title>
+    <updated>2026-08-10T23:41:39.316Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">explore.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#on-resolver-2026-08-11T10:37:50.028Z</id>
+    <title>*.on.dig.net: degraded</title>
+    <updated>2026-08-11T10:37:50.028Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">*.on.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#on-resolver-2026-08-11T11:30:49.867Z</id>
+    <title>*.on.dig.net: up</title>
+    <updated>2026-08-11T11:30:49.867Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">*.on.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#dignet-2026-08-11T12:26:54.971Z</id>
+    <title>dig.net: degraded</title>
+    <updated>2026-08-11T12:26:54.971Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#apt-2026-08-11T12:26:55.160Z</id>
+    <title>apt.dig.net: degraded</title>
+    <updated>2026-08-11T12:26:55.160Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">apt.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#relay-2026-08-11T12:26:55.392Z</id>
+    <title>relay.dig.net: degraded</title>
+    <updated>2026-08-11T12:26:55.392Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">relay.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#coinset-2026-08-11T12:26:55.404Z</id>
+    <title>coinset.org ChainView: degraded</title>
+    <updated>2026-08-11T12:26:55.404Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">coinset.org ChainView is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#explore-2026-08-11T12:26:55.479Z</id>
+    <title>explore.dig.net: degraded</title>
+    <updated>2026-08-11T12:26:55.479Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">explore.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-08-11T12:26:55.562Z</id>
+    <title>rpc.dig.net: degraded</title>
+    <updated>2026-08-11T12:26:55.562Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#on-resolver-2026-08-11T12:26:55.663Z</id>
+    <title>*.on.dig.net: degraded</title>
+    <updated>2026-08-11T12:26:55.663Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">*.on.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#bugreport-api-2026-08-11T12:26:56.131Z</id>
+    <title>api.bugreport.dig.net: degraded</title>
+    <updated>2026-08-11T12:26:56.131Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">api.bugreport.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#dignet-2026-08-11T13:59:51.128Z</id>
+    <title>dig.net: up</title>
+    <updated>2026-08-11T13:59:51.128Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#apt-2026-08-11T13:59:51.313Z</id>
+    <title>apt.dig.net: up</title>
+    <updated>2026-08-11T13:59:51.313Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">apt.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#relay-2026-08-11T13:59:51.363Z</id>
+    <title>relay.dig.net: up</title>
+    <updated>2026-08-11T13:59:51.363Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">relay.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#explore-2026-08-11T13:59:51.367Z</id>
+    <title>explore.dig.net: up</title>
+    <updated>2026-08-11T13:59:51.367Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">explore.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-08-11T13:59:51.497Z</id>
+    <title>rpc.dig.net: up</title>
+    <updated>2026-08-11T13:59:51.497Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#coinset-2026-08-11T13:59:51.530Z</id>
+    <title>coinset.org ChainView: up</title>
+    <updated>2026-08-11T13:59:51.530Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">coinset.org ChainView recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#on-resolver-2026-08-11T13:59:51.808Z</id>
+    <title>*.on.dig.net: up</title>
+    <updated>2026-08-11T13:59:51.808Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">*.on.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#bugreport-api-2026-08-11T13:59:52.087Z</id>
+    <title>api.bugreport.dig.net: up</title>
+    <updated>2026-08-11T13:59:52.087Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">api.bugreport.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#explore-2026-08-12T21:27:23.428Z</id>
+    <title>explore.dig.net: degraded</title>
+    <updated>2026-08-12T21:27:23.428Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">explore.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#dignet-2026-08-12T21:27:23.544Z</id>
+    <title>dig.net: degraded</title>
+    <updated>2026-08-12T21:27:23.544Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#apt-2026-08-12T21:27:23.689Z</id>
+    <title>apt.dig.net: degraded</title>
+    <updated>2026-08-12T21:27:23.689Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">apt.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-08-12T21:27:23.745Z</id>
+    <title>docs.dig.net: degraded</title>
+    <updated>2026-08-12T21:27:23.745Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#relay-2026-08-12T21:27:23.772Z</id>
+    <title>relay.dig.net: degraded</title>
+    <updated>2026-08-12T21:27:23.772Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">relay.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-08-12T21:27:23.901Z</id>
+    <title>rpc.dig.net: degraded</title>
+    <updated>2026-08-12T21:27:23.901Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-08-12T21:27:23.951Z</id>
+    <title>hub.dig.net /v1: degraded</title>
+    <updated>2026-08-12T21:27:23.951Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#coinset-2026-08-12T21:27:24.058Z</id>
+    <title>coinset.org ChainView: degraded</title>
+    <updated>2026-08-12T21:27:24.058Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">coinset.org ChainView is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#on-resolver-2026-08-12T21:27:24.207Z</id>
+    <title>*.on.dig.net: degraded</title>
+    <updated>2026-08-12T21:27:24.207Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">*.on.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#bugreport-api-2026-08-12T21:27:24.600Z</id>
+    <title>api.bugreport.dig.net: degraded</title>
+    <updated>2026-08-12T21:27:24.600Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">api.bugreport.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-08-12T22:20:55.352Z</id>
+    <title>docs.dig.net: up</title>
+    <updated>2026-08-12T22:20:55.352Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#dignet-2026-08-12T22:20:55.424Z</id>
+    <title>dig.net: up</title>
+    <updated>2026-08-12T22:20:55.424Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#apt-2026-08-12T22:20:55.459Z</id>
+    <title>apt.dig.net: up</title>
+    <updated>2026-08-12T22:20:55.459Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">apt.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#coinset-2026-08-12T22:20:55.535Z</id>
+    <title>coinset.org ChainView: up</title>
+    <updated>2026-08-12T22:20:55.535Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">coinset.org ChainView recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#relay-2026-08-12T22:20:55.644Z</id>
+    <title>relay.dig.net: up</title>
+    <updated>2026-08-12T22:20:55.644Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">relay.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#explore-2026-08-12T22:20:55.695Z</id>
+    <title>explore.dig.net: up</title>
+    <updated>2026-08-12T22:20:55.695Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">explore.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#rpc-2026-08-12T22:20:55.819Z</id>
+    <title>rpc.dig.net: up</title>
+    <updated>2026-08-12T22:20:55.819Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">rpc.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#on-resolver-2026-08-12T22:20:56.165Z</id>
+    <title>*.on.dig.net: up</title>
+    <updated>2026-08-12T22:20:56.165Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">*.on.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#hub-api-2026-08-12T22:20:56.505Z</id>
+    <title>hub.dig.net /v1: up</title>
+    <updated>2026-08-12T22:20:56.505Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">hub.dig.net /v1 recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#bugreport-api-2026-08-12T22:20:56.580Z</id>
+    <title>api.bugreport.dig.net: up</title>
+    <updated>2026-08-12T22:20:56.580Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">api.bugreport.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#explore-2026-08-13T04:31:04.375Z</id>
+    <title>explore.dig.net: degraded</title>
+    <updated>2026-08-13T04:31:04.375Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">explore.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#explore-2026-08-13T06:03:53.455Z</id>
+    <title>explore.dig.net: up</title>
+    <updated>2026-08-13T06:03:53.455Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">explore.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#coinset-2026-08-13T07:49:41.308Z</id>
+    <title>coinset.org ChainView: degraded</title>
+    <updated>2026-08-13T07:49:41.308Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">coinset.org ChainView is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#coinset-2026-08-13T09:03:58.660Z</id>
+    <title>coinset.org ChainView: up</title>
+    <updated>2026-08-13T09:03:58.660Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">coinset.org ChainView recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-08-13T16:40:06.070Z</id>
+    <title>docs.dig.net: degraded</title>
+    <updated>2026-08-13T16:40:06.070Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#docs-2026-08-13T17:44:14.782Z</id>
+    <title>docs.dig.net: up</title>
+    <updated>2026-08-13T17:44:14.782Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">docs.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#apt-2026-08-16T06:20:34.385Z</id>
+    <title>apt.dig.net: degraded</title>
+    <updated>2026-08-16T06:20:34.385Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">apt.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#apt-2026-08-16T07:08:00.248Z</id>
+    <title>apt.dig.net: up</title>
+    <updated>2026-08-16T07:08:00.248Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">apt.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#explore-2026-08-17T13:50:10.332Z</id>
+    <title>explore.dig.net: degraded</title>
+    <updated>2026-08-17T13:50:10.332Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">explore.dig.net is now degraded (was up).</content>
+  </entry>
+  <entry>
+    <id>https://status.dig.net/#explore-2026-08-17T14:20:23.235Z</id>
+    <title>explore.dig.net: up</title>
+    <updated>2026-08-17T14:20:23.235Z</updated>
+    <link href="https://status.dig.net/" />
+    <content type="text">explore.dig.net recovered (degraded -&gt; up).</content>
+  </entry>
+</feed>
